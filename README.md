@@ -14,8 +14,9 @@ Costa (CUC), Barranquilla. Automatiza en minutos lo que manualmente toma horas:
 consultar estación por estación en los portales del IDEAM, descargar, limpiar
 y organizar los archivos.
 
-> **Guías visuales**: si prefieres ver el proceso completo en una sola página,
-> descarga la [infografía del flujo local](https://github.com/sergiobc27/ideam-data-automator/blob/main/docs/infografias/infografia-flujo-local.pdf)
+> **Guías visuales**: hay tres [videoguías con el paso a paso en pantalla](https://ideam.sergiobc.com/guias)
+> (instalar la herramienta, por sus dos vías, y explorar la plataforma web).
+> Si prefieres leerlo, descarga la [infografía del flujo local](https://github.com/sergiobc27/ideam-data-automator/blob/main/docs/infografias/infografia-flujo-local.pdf)
 > o el [instructivo paso a paso](https://github.com/sergiobc27/ideam-data-automator/blob/main/docs/infografias/instructivo-local.pdf) (PDF).
 > La versión web de la plataforma vive en [ideam.sergiobc.com](https://ideam.sergiobc.com).
 
@@ -28,6 +29,19 @@ y organizar los archivos.
 ## Guía paso a paso: tus primeros datos en 5 minutos
 
 ¿Primera vez? Sigue estos pasos tal cual. No necesitas saber programar.
+
+**¿Prefieres verlo antes de hacerlo?** Un minuto de video por cada vía. Haz clic
+en la que se parezca a lo que tienes a mano:
+
+<p align="center">
+  <a href="https://ideam.sergiobc.com/guias#instalar-desde-pypi"><img src="https://raw.githubusercontent.com/sergiobc27/ideam-data-automator/main/docs/img/video-instalar-desde-pypi.png" alt="Video de 1 minuto: instalar la herramienta desde la pagina del proyecto en PyPI" width="420"></a>
+  <a href="https://ideam.sergiobc.com/guias#instalar-desde-github"><img src="https://raw.githubusercontent.com/sergiobc27/ideam-data-automator/main/docs/img/video-instalar-desde-github.png" alt="Video de 1 minuto: recorrido por el repositorio e instalacion siguiendo la guia del README" width="420"></a>
+</p>
+
+- **Izquierda, desde PyPI**: copias el comando desde la página del proyecto y lo
+  pegas en PowerShell.
+- **Derecha, desde el repositorio**: recorrido por GitHub y la misma instalación
+  con la forma `python -m pip install`.
 
 > **¿Sin Python y sin comandos?** También hay un **ejecutable de doble clic
 > para Windows**: descarga `IDEAM-Data-Automator.exe` desde la
@@ -230,10 +244,17 @@ puedes explorar los mismos datos desde el navegador (gráficas, mapas y más)
 sin instalar nada. Usa la que se acomode a tu trabajo: la local para
 descargar series completas a tus carpetas, la web para consultar y visualizar.
 
+Estos son los 3 minutos que tarda el recorrido completo por la plataforma web:
+
+<p align="center">
+  <a href="https://ideam.sergiobc.com/guias#explorar-plataforma-web"><img src="https://raw.githubusercontent.com/sergiobc27/ideam-data-automator/main/docs/img/video-explorar-plataforma-web.png" alt="Video de 3 minutos: recorrido por la plataforma web, de la analitica al extractor de datos" width="760"></a>
+</p>
+
 ## Documentación
 
 | Documento | Qué contiene |
 | --- | --- |
+| [Videoguías](https://ideam.sergiobc.com/guias) | Los tres recorridos en pantalla: instalar por PyPI, instalar desde el repositorio y explorar la plataforma web |
 | [Infografía del flujo local](https://github.com/sergiobc27/ideam-data-automator/blob/main/docs/infografias/infografia-flujo-local.pdf) | El proceso completo de descarga en una página visual |
 | [Instructivo paso a paso](https://github.com/sergiobc27/ideam-data-automator/blob/main/docs/infografias/instructivo-local.pdf) | Guía de instalación y uso con capturas |
 | [docs/HISTORIA.md](https://github.com/sergiobc27/ideam-data-automator/blob/main/docs/HISTORIA.md) | Historia y evolución del proyecto |
